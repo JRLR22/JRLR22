@@ -2,7 +2,6 @@
 
 ## Hola, soy Raúl López
 
-Egresado de la **Licenciatura en Informática** de la Facultad de Informática Culiacán (UAS). Mi tesis, ya aprobada, fue un sistema de apoyo diagnóstico con IA para radiografías de tórax; la titulación está en proceso.
 
 Desarrollo aplicaciones web de punta a punta (backend, frontend y despliegue con Docker) y me interesa el aprendizaje profundo aplicado a imágenes médicas.
 
@@ -35,7 +34,6 @@ E-commerce en Laravel 12 con carrito, cupones, pagos con Stripe y PayPal, factur
 
 ## Hi, I'm Raúl López
 
-Graduate of the **B.Sc. in Informatics** program at the School of Informatics Culiacán, Autonomous University of Sinaloa (UAS), Mexico. My approved thesis is an AI-assisted diagnostic support system for chest X-rays; my degree is currently being processed.
 
 I build web applications end to end (backend, frontend and Docker deployment), and I'm interested in deep learning applied to medical imaging.
 
